@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-stopwatt.onrender.com/sitemap.xml
